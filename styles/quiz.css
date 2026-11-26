@@ -1,0 +1,75 @@
+
+/* General page styling */
+body {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 18px;
+    color: #222;
+    background-color: #fff;
+    margin: 25px;
+}
+
+h1 {
+    color: navy;
+    font-size: 28px;
+    margin-bottom: 18px;
+}
+
+/* Quiz form styling */
+form {
+    background-color: #eee;
+    padding: 26px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    max-width: 660px;
+}
+
+label {
+    display: block;
+    margin-bottom: 10px;
+}
+
+input,
+textarea,
+select {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 10px;
+    font-size: 17px;
+    font-family: Arial, sans-serif;
+    border: 1px solid #888;
+    border-radius: 2px;
+    margin-bottom: 22px;
+}
+
+textarea {
+    resize: vertical;
+}
+
+pre {
+    background-color: #333;
+    color: white;
+    padding: 20px;
+    max-width: 413px;
+    margin: 10px auto 18px;
+    overflow-x: auto;
+}
+
+pre code {
+    font-size: 14px;
+}
+
+button {
+    width: 100%;
+    padding: 17px;
+    background-color: navy;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    font-size: 20px;
+    letter-spacing: 2px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #000066;
+}
