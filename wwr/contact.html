@@ -4,9 +4,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Discover our rafting company's story, passion for adventure, and unforgettable white water rafting experiences.">
+    <meta name="description" content="Contact Rapids Adventure for rafting inquiries, reservations, and information about our white water rafting experiences. Find our address, contact details, and send us a message.">
     <meta name="author" content="Peace Moses">
-    <title>About Us | Rapids Adventure</title>
+    <title>Contact Us | Rapids Adventure</title>
     <link rel="stylesheet" href="styles/rafting.css">
 </head>
 
@@ -23,78 +23,98 @@
     </header>
 
     <main>
-        <div class="hero">
-            <img src="images/rafting-hero.jpg" alt="People enjoying a white water rafting adventure">
+        <section class="contact-info">
+            <h1>Contact Us</h1>
 
-            <h1>Rapids Adventure</h1>
+            <address>
+                <strong>Rapids Adventure</strong><br>
+                123 Main River Street<br>
+                Kolob, California<br>
+                <a href="tel:+19999999999">+1 999 999 9999</a><br>
+                <a href="mailto:info@rapidsadventure.com">info@rapidsadventure.com</a>
+            </address>
+        </section>
 
-            <article>
-                <img src="images/happy-client.avif" alt="Happy rafting client">
+        <section class="contact-content">
 
-                <p>
-                    At Rapids Adventure, we believe life is better when
-                    lived boldly. Our mission is to bring people closer
-                    to nature through exciting, safe, and unforgettable
-                    white water rafting experiences. Whether you are a
-                    beginner or an experienced adventurer, we have
-                    something exciting waiting for you.
-                </p>
-            </article>
-        </div>
+            <div class="map">
+                <iframe
+                    src="https://maps.google.com/maps?q=Kolob%20California&t=&z=13&ie=UTF8&iwloc=&output=embed"
+                    width="100%"
+                    height="300"
+                    loading="lazy"
+                    title="Map showing the location of Rapids Adventure">
+                </iframe>
+            </div>
 
-        <section class="history">
-            <h2>History</h2>
+            <form class="contact-form" action="#" method="post">
+                <div class="form-group">
+                    <label for="fullname">Name</label>
+                    <input type="text" id="fullname" name="fullname" placeholder="Your name" required>
+                </div>
 
-            <div class="history-content">
-                <p>
-                    Rapids Adventure began with a simple dream: to share
-                    the excitement of exploring rivers and experiencing
-                    nature. What started as a small group of adventure
-                    lovers has grown into a destination for people seeking
-                    memorable outdoor experiences.
-                </p>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="Your email address" required>
+                </div>
 
-                <img src="images/rafting-hero.jpg" alt="A rafting adventure on a river">
+                <fieldset>
+                    <legend>Message Purpose</legend>
 
-                <p>
-                    Today, we continue to welcome adventurers from all
-                    walks of life. Our commitment to safety, teamwork,
-                    and unforgettable experiences makes every trip
-                    special.
-                </p>
+                    <label>
+                        <input type="radio" name="purpose" value="general-inquiry" required>
+                        General Inquiry
+                    </label>
+
+                    <label>
+                        <input type="radio" name="purpose" value="reservation-question">
+                        Reservation Question
+                    </label>
+
+                    <label>
+                        <input type="radio" name="purpose" value="website-suggestion">
+                        Website Suggestion
+                    </label>
+                </fieldset>
+
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Type your message here..." required></textarea>
+                </div>
+
+                <div class="newsletter">
+                    <label for="subscribe">
+                        <input type="checkbox" id="subscribe" name="subscribe">
+                        Please subscribe me to the monthly newsletter
+                    </label>
+                </div>
+
+                <button type="submit">Send Message</button>
+            </form>
+
+        </section>
+
+        <section class="employee-profiles">
+            <h2>We Are Here to Serve You</h2>
+
+            <div class="employee-gallery">
+                <figure>
+                    <img src="images/employee-1.jpg" alt="Rapids Adventure employee">
+                    <figcaption>John Smith - Operations Manager</figcaption>
+                </figure>
+
+                <figure>
+                    <img src="images/employee-2.jpg" alt="Rapids Adventure employee">
+                    <figcaption>Sarah Johnson - Head Rafting Guide</figcaption>
+                </figure>
+
+                <figure>
+                    <img src="images/employee-3.jpg" alt="Rapids Adventure employee">
+                    <figcaption>Michael Brown - Customer Service Manager</figcaption>
+                </figure>
             </div>
         </section>
 
-        <section class="adventures">
-            <h2>Adventure Awaits You!</h2>
-
-            <div class="adventure-gallery">
-                <figure>
-                    <img src="images/adventure-1.jpg" alt="Rafters navigating exciting river rapids">
-                    <figcaption>Los Dientes del Diablo</figcaption>
-                </figure>
-
-                <figure>
-                    <img src="images/adventure-2.jpg" alt="White water rafting through a river">
-                    <figcaption>Big Mallard</figcaption>
-                </figure>
-
-                <figure>
-                    <img src="images/adventure-3.jpg" alt="A group enjoying a rafting adventure">
-                    <figcaption>Half Day Adventure</figcaption>
-                </figure>
-
-                <figure>
-                    <img src="images/adventure-4.jpg" alt="Adventurers navigating white water">
-                    <figcaption>Rapid Thunder</figcaption>
-                </figure>
-
-                <figure>
-                    <img src="images/adventure-5.jpg" alt="Rafters enjoying the river">
-                    <figcaption>Sunset Rapids</figcaption>
-                </figure>
-            </div>
-        </section>
     </main>
 
     <footer>
