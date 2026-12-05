@@ -91,8 +91,8 @@ main {
     width: 100%;
     text-align: center;
     color: white;
-    background-color: rgba(0, 0, 0, 0.5);
-    padding: 15px;
+    background-color: rgba(45, 27, 78, 0.75);
+    padding: 20px;
     font-family: var(--heading-font);
 }
 
@@ -308,6 +308,83 @@ section h2 {
     background-color: #351467;
 }
 
+/* HOME PAGE NEWSLETTER */
+
+.newsletter {
+    padding: 30px;
+    margin: 30px auto;
+    text-align: center;
+}
+
+.newsletter form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 400px;
+    margin: 20px auto;
+}
+
+.newsletter input {
+    padding: 10px;
+    border: 1px solid #777;
+    border-radius: 4px;
+}
+
+.newsletter button {
+    padding: 12px;
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+/* HOME PAGE CALL TO ACTION */
+
+.home-cta {
+    padding: 30px;
+    text-align: center;
+    background-color: #eee8f5;
+}
+
+.home-cta a {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 20px;
+    background-color: var(--primary-color);
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* HOME PAGE GRID */
+
+.home-content {
+    padding: 30px;
+    text-align: center;
+}
+
+.home-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.home-grid img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.home-grid h3 {
+    margin: 15px 0;
+}
+
+.home-grid p {
+    line-height: 1.6;
+}
+
 /* EMPLOYEE PROFILES */
 
 .employee-gallery {
@@ -403,6 +480,10 @@ footer p {
         grid-template-columns: 1fr;
     }
 
+    .home-grid {
+        grid-template-columns: 1fr;
+    }
+
     .map iframe {
         height: 280px;
     }
@@ -411,25 +492,4 @@ footer p {
         flex-direction: column;
         gap: 15px;
     }
-}
-
-.hero {
-    position: relative;
-}
-
-.hero > img {
-    display: block;
-    width: 100%;
-    height: auto;
-}
-
-.hero h1 {
-    position: absolute;
-    top: 20px;
-    left: 0;
-    width: 100%;
-    padding: 20px;
-    text-align: center;
-    background-color: rgba(45, 27, 78, 0.75);
-    color: white;
 }
